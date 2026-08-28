@@ -1,17 +1,36 @@
-# school_app
+# 🏫 스쿨 멘토 커뮤니티 앱 (School Mentor Community App)
 
-A new Flutter project.
+> **헥사곤 동아리 프로젝트**  
+> 학생 간 자유로운 멘토링과 AI 기반 학업 지원을 결합한 커뮤니티 애플리케이션입니다.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🛠 기술 스택 (Tech Stack)
+- **Framework**: Flutter (Dart)
+- **AI Engine**: Google Gemini API
+- **Version Control**: Git / GitHub
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## 📌 프로젝트 개발 일지 (Development Log)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### 1단계: 프로젝트 기본 구조 및 핵심 UI 설계
+- **로그인 및 사용자 인증 화면 구축**: 앱 진입을 위한 기본 로그인 UI 및 화면 이동 흐름 설계
+- **메인 커뮤니티 레이아웃 완성**: 익명 게시판, AI 챗봇, 자료실 등으로 이동할 수 있는 하단 탭 및 메인 홈 구조 구현
+
+### 2단계: 주요 기능 구현 및 AI 연동
+- **익명 게시판 기능 구현**: 학생 간 자유로운 질의응답 및 멘토링이 가능한 게시글/댓글 작성 기능 개발
+- **Gemini API 기반 AI 챗봇 탑재**: 학생들의 학업/학교 생활 질문에 실시간으로 답변하는 AI 멘토 연동
+- **AI 자료 자동 분류방 구축**: 첨부된 문서 및 커뮤니티 자료를 AI가 주제별로 자동 분류해 주는 공간 개발
+
+### 3단계: 트러블슈팅 및 성능 최적화 (오류 수정)
+- **AI 챗봇 무한 로딩 및 메모리 누수 문제 해결**
+  - **문제 현상**: AI 응답 요청 시 네트워크 지연이 발생하면 화면이 멈추거나 메모리 점유율이 급증하는 현상 발생
+  - **해결 방안**: 비동기 처리(`async/await`) 로직에 **타임아웃(Timeout) 설정**을 추가하고, 상태 관리 구조를 개선하여 메모리 누수 차단
+- **API 통신 및 데이터 파싱 예외 처리**
+  - **문제 현상**: AI 답변 데이터를 받아오는 과정에서 예외 상황(잘못된 응답 형태 등) 발생 시 앱이 강제 종료되는 오류
+  - **해결 방안**: **예외 처리(`try-catch`) 로직 강화** 및 데이터 모델의 JSON 파싱 구조를 안정적으로 재설계하여 방어 코드 구축
+
+### 4단계: UI/UX 고도화 및 디자인 리팩토링
+- **디자인 시안 반영**: 초기 기본 컴포넌트 위주의 투박했던 디자인을 트렌디하고 세련된 맞춤형 UI로 전면 고도화
+- **사용성 개선**: AI 대화 입력창 반응 속도 개선 및 게시판 로딩 애니메이션 추가로 사용자 경험 향상
