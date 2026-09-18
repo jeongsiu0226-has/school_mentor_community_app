@@ -33,4 +33,17 @@
 
 ### 4단계: UI/UX 고도화 및 디자인 리팩토링
 - **디자인 시안 반영**: 초기 기본 컴포넌트 위주의 투박했던 디자인을 트렌디하고 세련된 맞춤형 UI로 전면 고도화
-- **사용성 개선**: AI 대화 입력창 반응 속도 개선 및 게시판 로딩 애니메이션 추가로 사용자 경험 향상
+- **사용성 개선**: AI 대화 입력창 반응 속도 개선 및 게시판 로딩 애니메이션 추가로 사용자 경험 향상## 🛠️ 개발일지 (Development Log)
+
+### 2026-09 (Firebase 연동 및 인증 환경 구축)
+- **개발 환경 설정**: 
+  - 윈도우 심볼릭 링크 권한 및 PowerShell 실행 정책(`RemoteSigned`) 설정 완료
+  - Node.js(`OpenJS.NodeJS`) 및 공식 Firebase CLI(`firebase-tools`) 설치 완료
+- **FlutterFire 연동**:
+  - `flutterfire_cli` 글로벌 설치 및 `flutterfire configure` 실행
+  - `lib/firebase_options.dart` 파일 생성 완료 (Web, Android, iOS, macOS, Windows 플랫폼 설정 적용)
+- **Firebase 인증(Authentication) 설정**:
+  - Firebase 콘솔에서 Google 로그인 제공업체 사용 설정 완료
+  - 안드로이드 디버그 SHA-1 키 추출 (`54:2E:38:B1:A4:2C:40:CB:A3:64:0A:15:AF:96:E9:40:16:55:D0:74`) 및 Firebase 프로젝트 설정 등록 완료
+- **앱 초기화**:
+  - `lib/main.dart` 내 `Firebase.initializeApp()` 비동기 초기화 코드 적용 완료
